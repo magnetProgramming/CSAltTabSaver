@@ -59,7 +59,7 @@ Usage
 
 Script version:
 1. Install AutoHotkey v2
-2. Double-click CS2_Focus_Lock.ahk
+2. Double-click CSAltTabSaver.ahk
 
 Compiled version:
 1. Download the EXE from the Releases page
